@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SEI Energia — Ambiente</title>
+<style>
+:root{color-scheme:light;--blue:#364b81;--blue2:#43589a;--brown:#503f3d;--light:#99807a;--bg:#f4f6fb;--card:#fff;--ink:#1a2233;--muted:#6b7488;--line:#e4e8f1;}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;display:flex;flex-direction:column;}
+.hero{background:linear-gradient(135deg,#364b81 0%,#43589a 55%,#5468b5 100%);color:#fff;padding:38px 22px 30px;text-align:center;position:relative;overflow:hidden;}
+.hero::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;background:rgba(255,255,255,.08);border-radius:50%;}
+.badge{width:62px;height:62px;border-radius:14px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);display:inline-grid;place-items:center;font-weight:800;font-size:20px;letter-spacing:1px;margin-bottom:12px;}
+.hero h1{margin:0;font-size:30px;letter-spacing:.3px;}
+.hero p{margin:8px 0 0;opacity:.92;font-size:15px;}
+.wrap{max-width:880px;margin:0 auto;padding:34px 20px 60px;width:100%;flex:1;}
+.wrap h2{font-size:16px;text-transform:uppercase;letter-spacing:.8px;color:var(--muted);margin:0 4px 6px;display:flex;align-items:center;gap:9px;}
+.wrap h2::before{content:"";width:6px;height:18px;background:#f5821f;border-radius:3px;}
+.sub{color:var(--muted);font-size:14px;margin:0 4px 22px;}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px;}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 1px 3px rgba(20,30,60,.06),0 8px 24px rgba(20,30,60,.06);text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s,border-color .15s;border-top:5px solid var(--blue);}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(20,30,60,.12);border-color:#c9d6ff;}
+.card .ic{font-size:30px;margin-bottom:10px;}
+.card h3{margin:0 0 6px;font-size:19px;color:var(--blue);}
+.card p{margin:0;font-size:13.5px;color:var(--muted);line-height:1.5;flex:1;}
+.card .go{margin-top:16px;font-weight:700;font-size:13.5px;color:var(--blue);}
+.card.crm{border-top-color:#16a34a;} .card.crm h3,.card.crm .go{color:#16a34a;}
+.footer{text-align:center;color:var(--muted);font-size:12px;padding:18px;border-top:1px solid var(--line);}
+</style>
+</head>
+<body>
+  <div class="hero">
+    <div class="badge">SEI</div>
+    <h1>SEI Energia</h1>
+    <p>Gestão e Eficiência Energética</p>
+  </div>
+  <div class="wrap">
+    <h2>Ambiente da SEI Energia</h2>
+    <p class="sub">Escolha abaixo a ferramenta que deseja acessar.</p>
+    <div class="cards">
+      <a class="card crm" href="https://grupochr.github.io/crm-sei/">
+        <div class="ic">📊</div>
+        <h3>CRM Comercial</h3>
+        <p>Prospects, negociações, clientes fechados e recorrentes. Funil Kanban, dashboard, follow-ups e backup dos dados.</p>
+        <div class="go">Abrir CRM →</div>
+      </a>
+      <a class="card" href="https://grupochr.github.io/jornada-sei/">
+        <div class="ic">🧭</div>
+        <h3>Jornada da Mentoria</h3>
+        <p>Acompanhamento da mentoria CHR: linha do tempo dos encontros, pilares, engajamento e a jornada de tarefas com prazos e responsáveis.</p>
+        <div class="go">Abrir Jornada →</div>
+      </a>
+    </div>
+  </div>
+  <div class="footer">SEI Energia · Mentoria CHR · gestao@mentoriachr.com · (62) 9.9918-2876</div>
+</body>
+</html>
